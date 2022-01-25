@@ -23,5 +23,5 @@ Pahest repositories will be easily transferable between different Pahest deploym
 
 All Pahest content will have metadata such as tags and maybe well-specified fields such as date, title, and description. All Pahest content will be versioned.
 
-## Implementation
-Many problems need to be solved and questions need to be answered to achieve a usable initial implementation. This document does not aim to cover any of that, especially since none of it has really been thought through yet. This document aims to make Pahest sound like a _good idea_. If it does, then it's worth implementing and I may spend some more time on it. If it doesn't, I'm curious why.
+## Final words
+Many real problems need to be solved and questions need to be answered to achieve a usable initial implementation. This document does not aim to cover any of that, especially since none of it has really been thought through yet. Instead, this document aims to make Pahest sound like a _good idea_. If it does, then it's worth implementing and I may spend some more time on it. If it doesn't, I'm curious why.
